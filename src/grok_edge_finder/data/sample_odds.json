@@ -1,0 +1,270 @@
+[
+  {
+    "id": "nfl-demo-chiefs-bills",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-13T18:00:00Z",
+    "home_team": "Buffalo Bills",
+    "away_team": "Kansas City Chiefs",
+    "bookmakers": [
+      {
+        "key": "pinnacle",
+        "title": "Pinnacle",
+        "last_update": "2026-12-06T14:05:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "outcomes": [
+              {"name": "Kansas City Chiefs", "price": 1.9},
+              {"name": "Buffalo Bills", "price": 1.98}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-12-06T14:06:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "outcomes": [
+              {"name": "Kansas City Chiefs", "price": 2.05},
+              {"name": "Buffalo Bills", "price": 1.87}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-12-06T14:06:30Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "outcomes": [
+              {"name": "Kansas City Chiefs", "price": 1.74},
+              {"name": "Buffalo Bills", "price": 2.15}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-12-06T14:07:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "outcomes": [
+              {"name": "Kansas City Chiefs", "price": 1.91},
+              {"name": "Buffalo Bills", "price": 1.91}
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nfl-demo-cowboys-eagles",
+    "sport_key": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "commence_time": "2026-12-13T21:25:00Z",
+    "home_team": "Philadelphia Eagles",
+    "away_team": "Dallas Cowboys",
+    "bookmakers": [
+      {
+        "key": "pinnacle",
+        "title": "Pinnacle",
+        "last_update": "2026-12-06T14:08:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "outcomes": [
+              {"name": "Dallas Cowboys", "price": 1.93},
+              {"name": "Philadelphia Eagles", "price": 1.95}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-12-06T14:08:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "outcomes": [
+              {"name": "Dallas Cowboys", "price": 1.91},
+              {"name": "Philadelphia Eagles", "price": 1.91}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-12-06T14:08:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "outcomes": [
+              {"name": "Dallas Cowboys", "price": 1.92},
+              {"name": "Philadelphia Eagles", "price": 1.9}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-12-06T14:08:30Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "outcomes": [
+              {"name": "Dallas Cowboys", "price": 1.95},
+              {"name": "Philadelphia Eagles", "price": 1.87}
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nba-demo-lakers-celtics",
+    "sport_key": "basketball_nba",
+    "sport_title": "NBA",
+    "commence_time": "2026-12-07T00:30:00Z",
+    "home_team": "Boston Celtics",
+    "away_team": "Los Angeles Lakers",
+    "bookmakers": [
+      {
+        "key": "pinnacle",
+        "title": "Pinnacle",
+        "last_update": "2026-12-06T14:09:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "outcomes": [
+              {"name": "Los Angeles Lakers", "price": 1.87},
+              {"name": "Boston Celtics", "price": 1.95}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-12-06T14:09:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "outcomes": [
+              {"name": "Los Angeles Lakers", "price": 2.05},
+              {"name": "Boston Celtics", "price": 1.83}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-12-06T14:09:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "outcomes": [
+              {"name": "Los Angeles Lakers", "price": 1.8},
+              {"name": "Boston Celtics", "price": 1.95}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-12-06T14:09:30Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "outcomes": [
+              {"name": "Los Angeles Lakers", "price": 1.91},
+              {"name": "Boston Celtics", "price": 1.87}
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "epl-demo-arsenal-chelsea",
+    "sport_key": "soccer_epl",
+    "sport_title": "EPL",
+    "commence_time": "2026-12-12T15:00:00Z",
+    "home_team": "Chelsea",
+    "away_team": "Arsenal",
+    "bookmakers": [
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-12-06T14:10:00Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "outcomes": [
+              {"name": "Arsenal", "price": 2.55},
+              {"name": "Draw", "price": 3.3},
+              {"name": "Chelsea", "price": 3.1}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-12-06T14:10:10Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "outcomes": [
+              {"name": "Arsenal", "price": 2.4},
+              {"name": "Draw", "price": 3.55},
+              {"name": "Chelsea", "price": 2.95}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-12-06T14:10:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "outcomes": [
+              {"name": "Arsenal", "price": 2.45},
+              {"name": "Draw", "price": 3.4},
+              {"name": "Chelsea", "price": 3.3}
+            ]
+          }
+        ]
+      },
+      {
+        "key": "caesars",
+        "title": "Caesars",
+        "last_update": "2026-12-06T14:10:30Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "outcomes": [
+              {"name": "Arsenal", "price": 2.5},
+              {"name": "Draw", "price": 3.35},
+              {"name": "Chelsea", "price": 3.15}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

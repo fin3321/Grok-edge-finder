@@ -1,0 +1,42 @@
+[project]
+name = "grok-edge-finder"
+version = "0.1.0"
+description = "Find sports-betting arbitrage and +EV prices, then ask Grok to explain them."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "@fin3321" }]
+keywords = ["grok", "xai", "odds", "arbitrage", "betting", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = ["rich>=13.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+grok-edge-finder = "grok_edge_finder.cli:main"
+
+[project.urls]
+Homepage = "https://x.com/fin3321"
+Source = "https://github.com/fin3321/Grok-edge-finder"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/grok_edge_finder"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/grok_edge_finder/data/sample_odds.json" = "grok_edge_finder/data/sample_odds.json"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
